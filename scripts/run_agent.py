@@ -1,11 +1,7 @@
 """
 run_agent.py — Agente conversazionale interattivo (CLI).
 
-Avvia una sessione interattiva in cui puoi fare domande sui ristoranti
-in linguaggio naturale.
-
-Uso:
-    python scripts/run_agent.py
+All'avvio chiede se usare la modalità veloce (template) o LLM (llama3.2).
 
 Comandi speciali:
     :restaurants  — mostra la lista dei ristoranti disponibili
@@ -27,24 +23,44 @@ Comandi disponibili:
   :help         — mostra questo messaggio
   :quit         — esci
 
-Esempi di query:
-  "How is the food at Lucca Ristorante?"
-  "Tell me about the service at Pho Saigon"
-  "Is Taco Fiesta expensive?"
-  "What do people say about Sushi Palace?"
+Esempi di domande:
+  "Com'è il cibo da Trattoria da Mario?"
+  "Il servizio da Pizzeria Bella Napoli è buono?"
+  "Quanto costa mangiare da Ristorante Borghese?"
+  "Com'è l'atmosfera da Osteria del Porto?"
 """
 
 
-def main():
+def scegli_modalita() -> str:
     print("\n" + "="*55)
     print("  Restaurant Review Agent — ABSA + RAG")
     print("  Progetto Data Mining and Text Analytics")
     print("="*55)
-    print("\nCaricamento pipeline (potrebbe richiedere qualche secondo)...\n")
+    print()
+    print("  Scegli la modalità di risposta:")
+    print("  [1] Veloce   — risposta immediata (template)")
+    print("  [2] LLM      — risposta in prosa con llama3.2 (più lenta)")
+    print()
 
-    pipeline = Pipeline()
+    while True:
+        scelta = input("  Scelta (1/2): ").strip()
+        if scelta == "1":
+            return "template"
+        elif scelta == "2":
+            return "llm"
+        else:
+            print("  Inserisci 1 o 2.")
 
-    print("Agente pronto! Scrivi la tua domanda in inglese.")
+
+def main():
+    modalita = scegli_modalita()
+
+    print(f"\nModalità selezionata: {'Veloce (template)' if modalita == 'template' else 'LLM (llama3.2)'}")
+    print("\nCaricamento pipeline...\n")
+
+    pipeline = Pipeline(use_llm=(modalita == "llm"))
+
+    print("Agente pronto! Fai la tua domanda.")
     print("Digita ':help' per i comandi disponibili.\n")
 
     while True:

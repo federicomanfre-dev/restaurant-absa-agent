@@ -61,8 +61,8 @@ class Retriever:
         Restituisce (business_id, nome) oppure (None, None) se non trovato.
 
         Esempio:
-            "How is the food at Lucca?" → ("rest_001", "Lucca Ristorante")
-            "tell me about pho saigon" → ("rest_003", "Pho Saigon")
+            "Com'è il cibo da Trattoria da Mario?" → ("rest_001", "Trattoria da Mario")
+            "Il servizio da Bella Napoli è buono?" → ("rest_002", "Pizzeria Bella Napoli")
         """
         names = list(self.name_to_id.keys())
         result = process.extractOne(

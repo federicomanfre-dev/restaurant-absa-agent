@@ -59,7 +59,7 @@ def render(
     lines.append(f"{'='*55}\n")
 
     # Ordine di visualizzazione degli aspetti
-    aspect_order = ["food", "service", "ambience", "price"]
+    aspect_order = ["cibo", "servizio", "atmosfera", "prezzo"]
     aspects_to_show = [a for a in aspect_order if a in summary]
     # Aggiungi eventuali aspetti non in ordine standard
     aspects_to_show += [a for a in summary if a not in aspect_order]

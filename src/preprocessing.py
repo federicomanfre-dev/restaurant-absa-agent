@@ -6,7 +6,7 @@ Perché lo facciamo:
   Una recensione può dire "il cibo era ottimo ma il servizio era lento":
   dividerla in frasi ci permette di catturare entrambi i sentimenti
   su aspetti diversi.
-- Usiamo NLTK sent_tokenize, leggero e preciso per l'inglese.
+- Usiamo NLTK sent_tokenize, leggero e funzionale anche per l'italiano.
 """
 
 import json

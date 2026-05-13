@@ -29,14 +29,14 @@ def aggregate(
 
     Restituisce un dizionario:
       {
-        "food": {
+        "cibo": {
           "positive": 8, "neutral": 2, "negative": 1,
           "positive_pct": 72.7,
           "top_positive": ["La pasta era deliziosa.", ...],
           "top_negative": ["Il cibo era freddo.", ...],
           "verdict": "mostly_positive"
         },
-        "service": { ... },
+        "servizio": { ... },
         ...
       }
     """
