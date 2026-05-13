@@ -1,0 +1,20 @@
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0
+tqdm>=4.66
+
+# NLP
+nltk>=3.8
+
+# Embeddings + retrieval
+sentence-transformers>=2.7
+faiss-cpu>=1.7
+rapidfuzz>=3.6
+
+# ABSA
+transformers>=4.40
+torch>=2.2
+
+# Dev / demo
+jupyterlab>=4.0
+matplotlib>=3.8

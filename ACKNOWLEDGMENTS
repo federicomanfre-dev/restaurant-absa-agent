@@ -1,0 +1,59 @@
+ACKNOWLEDGMENTS
+===============
+
+This project uses the following open-source models and libraries:
+
+Models
+------
+- nlptown/bert-base-multilingual-uncased-sentiment
+  Multilingual BERT model for sentiment analysis (1-5 stars).
+  Trained on product reviews in 6 languages (EN, DE, FR, ES, IT, NL).
+  https://huggingface.co/nlptown/bert-base-multilingual-uncased-sentiment
+
+- sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  Multilingual sentence embedding model supporting 50+ languages.
+  Used to encode reviews and queries for semantic similarity search.
+  https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+
+Libraries
+---------
+- Hugging Face Transformers (https://github.com/huggingface/transformers)
+  Apache 2.0 License
+
+- Sentence-Transformers (https://www.sbert.net)
+  Apache 2.0 License
+
+- FAISS — Facebook AI Similarity Search (https://github.com/facebookresearch/faiss)
+  MIT License
+
+- NLTK — Natural Language Toolkit (https://www.nltk.org)
+  Apache 2.0 License
+
+- RapidFuzz (https://github.com/maxbachmann/RapidFuzz)
+  MIT License
+
+- PyTorch (https://pytorch.org)
+  BSD License
+
+- pandas (https://pandas.pydata.org)
+  BSD License
+
+- NumPy (https://numpy.org)
+  BSD License
+
+Academic References
+-------------------
+- Pontiki et al. (2014). SemEval-2014 Task 4: Aspect Based Sentiment Analysis.
+  Proceedings of SemEval 2014.
+
+- Reimers & Gurevych (2019). Sentence-BERT: Sentence Embeddings using
+  Siamese BERT-Networks. EMNLP 2019.
+
+- Johnson et al. (2019). Billion-scale similarity search with GPUs.
+  IEEE Transactions on Big Data.
+
+Course
+------
+Data Mining and Text Analytics
+Prof. Alessandro Bruno
+IULM University, Milan — A.Y. 2025/2026

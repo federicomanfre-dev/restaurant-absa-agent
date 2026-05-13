@@ -1,0 +1,496 @@
+{
+  "restaurants": [
+    {
+      "business_id": "rest_001",
+      "name": "Trattoria da Mario",
+      "city": "Roma",
+      "categories": "Trattoria, Cucina Italiana, Ristoranti",
+      "stars": 4.2,
+      "review_count": 15
+    },
+    {
+      "business_id": "rest_002",
+      "name": "Pizzeria Bella Napoli",
+      "city": "Napoli",
+      "categories": "Pizzeria, Ristoranti",
+      "stars": 4.5,
+      "review_count": 15
+    },
+    {
+      "business_id": "rest_003",
+      "name": "Osteria del Porto",
+      "city": "Genova",
+      "categories": "Osteria, Pesce, Ristoranti",
+      "stars": 3.9,
+      "review_count": 15
+    },
+    {
+      "business_id": "rest_004",
+      "name": "Ristorante Borghese",
+      "city": "Milano",
+      "categories": "Ristorante Gourmet, Cucina Italiana, Ristoranti",
+      "stars": 4.0,
+      "review_count": 15
+    },
+    {
+      "business_id": "rest_005",
+      "name": "Trattoria La Nonna",
+      "city": "Firenze",
+      "categories": "Trattoria, Cucina Toscana, Ristoranti",
+      "stars": 4.4,
+      "review_count": 15
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": "rev_001",
+      "business_id": "rest_001",
+      "stars": 5,
+      "text": "Cibo eccezionale, la pasta al sugo è semplicemente divina. I sapori sono autentici e le porzioni abbondanti. Il servizio è stato lento ma il personale era gentile e disponibile. L'atmosfera è calda e accogliente, tipica trattoria romana. I prezzi sono onesti per la qualità che offrono."
+    },
+    {
+      "review_id": "rev_002",
+      "business_id": "rest_001",
+      "stars": 4,
+      "text": "Ottima cucina tradizionale romana. La cacio e pepe era perfetta, cremosa al punto giusto. Il servizio è stato un po' lento, abbiamo aspettato quasi mezz'ora per i secondi. L'ambiente è rustico e piacevole. I prezzi sono nella media, nulla di esagerato."
+    },
+    {
+      "review_id": "rev_003",
+      "business_id": "rest_001",
+      "stars": 5,
+      "text": "La migliore trattoria di Roma senza dubbio. Il cibo è fresco, genuino e preparato con amore. Il cameriere era attento e ci ha consigliato i piatti del giorno in modo eccellente. L'atmosfera è romantica e intima, perfetta per una serata speciale. Ottimo rapporto qualità prezzo."
+    },
+    {
+      "review_id": "rev_004",
+      "business_id": "rest_001",
+      "stars": 2,
+      "text": "Esperienza deludente. Il cibo era mediocre e arrivato freddo, la carbonara sapeva di nulla. Il servizio era pessimo, il cameriere scortese e disattento. Il locale era rumoroso e caotico. Per i prezzi che chiedono mi aspettavo decisamente di meglio."
+    },
+    {
+      "review_id": "rev_005",
+      "business_id": "rest_001",
+      "stars": 4,
+      "text": "I piatti di pasta sono ottimi, specialmente l'amatriciana. Il tiramisù finale era una vera delizia. Il servizio potrebbe essere più veloce, abbiamo aspettato a lungo per il conto. L'atmosfera è piacevole e tipicamente romana. Prezzi giusti."
+    },
+    {
+      "review_id": "rev_006",
+      "business_id": "rest_001",
+      "stars": 3,
+      "text": "Cucina nella media, nulla di straordinario. Ho preso i rigatoni che erano un po' scotti. Il personale è stato cordiale ma lento. L'ambiente è carino ma rumoroso nel weekend. I prezzi sono un po' alti per quello che si mangia."
+    },
+    {
+      "review_id": "rev_007",
+      "business_id": "rest_001",
+      "stars": 5,
+      "text": "Esperienza culinaria meravigliosa. Ogni piatto era preparato con ingredienti freschi e di qualità. Il personale professionale e molto cordiale, ci hanno fatto sentire a casa. L'atmosfera è elegante ma non formale. I prezzi sono assolutamente giustificati dalla qualità."
+    },
+    {
+      "review_id": "rev_008",
+      "business_id": "rest_001",
+      "stars": 4,
+      "text": "Buona cucina romana, il baccalà era fresco e ben cucinato. Il servizio era un po' caotico ma i camerieri simpatici. L'ambiente è tipico e accogliente. Un po' caro ma si mangia bene."
+    },
+    {
+      "review_id": "rev_009",
+      "business_id": "rest_001",
+      "stars": 1,
+      "text": "Pessima esperienza. Il cibo era insipido e scadente, la pasta era scotta e il sugo in barattolo. Il cameriere era maleducato e ci ha fatto aspettare un'eternità. Il locale era sporco e maleodorante. Prezzi assurdi per questa qualità, non ci torno mai più."
+    },
+    {
+      "review_id": "rev_010",
+      "business_id": "rest_001",
+      "stars": 4,
+      "text": "La lasagna è la migliore che abbia mai mangiato fuori casa. Il servizio era lento ma genuinamente caldo e premuroso. L'atmosfera è romantica, ideale per una cena in coppia. Prezzi nella norma per Roma."
+    },
+    {
+      "review_id": "rev_011",
+      "business_id": "rest_001",
+      "stars": 5,
+      "text": "Un vero gioiello nascosto. La qualità del cibo è eccezionale, ingredienti freschi e sapori autentici. Il personale è attento ed efficiente. L'atmosfera è elegante e confortevole. I prezzi sono più che giustificati."
+    },
+    {
+      "review_id": "rev_012",
+      "business_id": "rest_001",
+      "stars": 3,
+      "text": "Cibo discreto ma non all'altezza della reputazione. Ho preso gli gnocchi che erano un po' pesanti. Il servizio era mediocre, dovevo richiedere continuamente l'acqua. L'ambiente è gradevole. I prezzi sono un po' eccessivi."
+    },
+    {
+      "review_id": "rev_013",
+      "business_id": "rest_001",
+      "stars": 5,
+      "text": "Una delle migliori esperienze culinarie degli ultimi anni. La carbonara era cremosa e perfetta, le bruschette fresche e saporite. Il cameriere è stato fantastico, gentile e molto professionale. Atmosfera bellissima. Prezzi più che onesti."
+    },
+    {
+      "review_id": "rev_014",
+      "business_id": "rest_001",
+      "stars": 2,
+      "text": "Non sono rimasto per niente impressionato. Il cibo era nella media, nulla di speciale. Il servizio lentissimo e il personale poco attento. L'atmosfera è accettabile ma il rumore fastidioso. Troppo caro per quello che offrono."
+    },
+    {
+      "review_id": "rev_015",
+      "business_id": "rest_001",
+      "stars": 4,
+      "text": "Ottima trattoria con cucina autentica. La pizza bianca e la pasta sono eccellenti. Il servizio buono, personale cordiale. Atmosfera calda e familiare. Prezzi onesti e porzioni abbondanti."
+    },
+    {
+      "review_id": "rev_016",
+      "business_id": "rest_002",
+      "stars": 5,
+      "text": "La pizza più buona che abbia mai mangiato in vita mia. L'impasto è soffice e ben lievitato, il pomodoro fresco e la mozzarella di bufala sublime. Il servizio è rapido e il personale simpaticissimo. L'ambiente è vivace e allegro. I prezzi sono bassissimi per questa qualità."
+    },
+    {
+      "review_id": "rev_017",
+      "business_id": "rest_002",
+      "stars": 5,
+      "text": "Pizza napoletana autentica come si deve. L'impasto è perfetto, con le classiche bruciature del forno a legna. Il personale è veloce e gentile anche quando il locale è pieno. L'atmosfera è caotica ma nel senso buono, tipicamente napoletana. Prezzi onestissimi."
+    },
+    {
+      "review_id": "rev_018",
+      "business_id": "rest_002",
+      "stars": 2,
+      "text": "Pizza deludente. L'impasto era crudo al centro e il condimento scadente. Il servizio era scortese e frettoloso. Il locale era sporco e mal tenuto. L'unica cosa positiva è che costa poco."
+    },
+    {
+      "review_id": "rev_019",
+      "business_id": "rest_002",
+      "stars": 4,
+      "text": "Pizza buonissima a prezzi molto accessibili. La margherita era fresca e gustosa, la friarielli e salsiccia eccezionale. Il servizio un po' lento ma in generale gentile. L'atmosfera è caotica ma piacevole. Ottimo valore."
+    },
+    {
+      "review_id": "rev_020",
+      "business_id": "rest_002",
+      "stars": 3,
+      "text": "Pizza nella media, nulla di eccezionale. L'impasto era discreto ma il condimento scarso. Il servizio era incostante, a volte veloce, a volte lento. Il posto è rumoroso e caotico. I prezzi sono buoni però."
+    },
+    {
+      "review_id": "rev_021",
+      "business_id": "rest_002",
+      "stars": 5,
+      "text": "Adoro questo posto. La pizza è incredibile, ogni morso è un'esplosione di sapori. Il personale è sempre sorridente e veloce. L'atmosfera è vivace e divertente. E i prezzi sono imbattibili per la qualità che offrono."
+    },
+    {
+      "review_id": "rev_022",
+      "business_id": "rest_002",
+      "stars": 1,
+      "text": "Esperienza orribile. La pizza era bruciata e insapore. Il cameriere era maleducato e non si è scusato neanche quando ha sbagliato l'ordine. Il locale era sporco e poco accogliente. Anche per il prezzo basso non vale la pena."
+    },
+    {
+      "review_id": "rev_023",
+      "business_id": "rest_002",
+      "stars": 4,
+      "text": "Ottima pizzeria napoletana. La pizza è sempre fragrante e ben condita. Il servizio è veloce anche nei momenti di punta. L'atmosfera è allegra e conviviale. Prezzi molto economici, si mangia bene con poco."
+    },
+    {
+      "review_id": "rev_024",
+      "business_id": "rest_002",
+      "stars": 3,
+      "text": "Pizza discreta, l'impasto era buono ma la farcitura era scarsina. Il servizio è stato nella media. L'atmosfera è caotica e rumorosa, non adatta a chi cerca tranquillità. I prezzi sono il punto forte."
+    },
+    {
+      "review_id": "rev_025",
+      "business_id": "rest_002",
+      "stars": 5,
+      "text": "Questa pizzeria è una perla. La qualità della pizza è straordinaria, con ingredienti freschi e un impasto da sogno. Il personale è cordiale ed efficiente. L'ambiente è autentico e accogliente. I prezzi sono accessibili a tutti."
+    },
+    {
+      "review_id": "rev_026",
+      "business_id": "rest_002",
+      "stars": 2,
+      "text": "Non all'altezza della fama. La pizza era mediocre e il servizio lento e scortese. Il locale era troppo rumoroso e affollato. L'unica nota positiva sono i prezzi contenuti."
+    },
+    {
+      "review_id": "rev_027",
+      "business_id": "rest_002",
+      "stars": 4,
+      "text": "Pizza napoletana come piace a me. L'impasto è leggero e le margherite sono saporite. Il servizio è stato rapido e gentile. L'atmosfera è vivace. Prezzi molto convenienti."
+    },
+    {
+      "review_id": "rev_028",
+      "business_id": "rest_002",
+      "stars": 3,
+      "text": "Pizza nella media. L'impasto era accettabile ma non eccezionale. Il servizio era ok. L'ambiente caotico. I prezzi bassi mi fanno tornare nonostante la qualità non sia sempre costante."
+    },
+    {
+      "review_id": "rev_029",
+      "business_id": "rest_002",
+      "stars": 4,
+      "text": "Buona pizza e ottimi prezzi. Le calzone erano deliziose e abbondanti. Il servizio cordiale. L'atmosfera può essere rumorosa nel weekend. In generale un ottimo posto per mangiare pizza autentica."
+    },
+    {
+      "review_id": "rev_030",
+      "business_id": "rest_002",
+      "stars": 5,
+      "text": "Pizza fantastica, la migliore di Napoli. L'impasto è fragrante e il condimento genuino. Il personale è sempre disponibile e simpatico. L'ambiente è vivace e caratteristico. Prezzi incredibilmente bassi per questa qualità. Consigliatissimo."
+    },
+    {
+      "review_id": "rev_031",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "Il pesce è freschissimo e cucinato in modo eccellente. Il branzino al forno era sublime, cotto alla perfezione. Il servizio è stato lento, abbiamo aspettato molto tempo prima di essere serviti. Il locale è sempre affollato e rumoroso. I prezzi sono nella media per il pesce fresco."
+    },
+    {
+      "review_id": "rev_032",
+      "business_id": "rest_003",
+      "stars": 4,
+      "text": "Ottima cucina di mare. Il fritto misto era croccante e fresco, le linguine alle vongole saporite. Il servizio può essere lento nelle ore di punta ma il personale è gentile. L'atmosfera è vivace e caotica. Prezzi accettabili per la qualità del pesce."
+    },
+    {
+      "review_id": "rev_033",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "La migliore osteria di pesce di Genova. Il pescato del giorno è sempre freschissimo e la preparazione è eccellente. Il servizio è attento e premuroso. L'ambiente è caratteristico e accogliente. Vale ogni centesimo."
+    },
+    {
+      "review_id": "rev_034",
+      "business_id": "rest_003",
+      "stars": 3,
+      "text": "Il pesce era buono ma non eccezionale come dicono. Il branzino era un po' asciutto. Il servizio era lentissimo, abbiamo aspettato 25 minuti solo per ordinare. Il locale è molto rumoroso. I prezzi sono onesti."
+    },
+    {
+      "review_id": "rev_035",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "Cucina di mare straordinaria. Ogni piatto era fresco e preparato con maestria. Il personale era cordiale e disponibile nonostante il locale fosse pieno. L'atmosfera è vivace e autentica. Ottimo rapporto qualità prezzo."
+    },
+    {
+      "review_id": "rev_036",
+      "business_id": "rest_003",
+      "stars": 2,
+      "text": "Molto deludente per un locale con queste recensioni. Il pesce non sembrava freschissimo e la preparazione era mediocre. Il servizio era terribile, ignorati per oltre trenta minuti. Il locale era troppo rumoroso e affollato. I prezzi però sono equi."
+    },
+    {
+      "review_id": "rev_037",
+      "business_id": "rest_003",
+      "stars": 4,
+      "text": "Buona cucina di pesce, il polpo alla griglia era morbido e saporito. Il servizio altalenante, a volte veloce, a volte da dimenticare. L'atmosfera è caotica ma caratteristica. Prezzi nella media."
+    },
+    {
+      "review_id": "rev_038",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "Una vera istituzione per il pesce a Genova. Il pescato è sempre fresco e i piatti sono preparati in modo tradizionale e genuino. Il personale è caloroso e disponibile anche quando il locale è al completo. L'atmosfera è autentica. I prezzi sono onesti."
+    },
+    {
+      "review_id": "rev_039",
+      "business_id": "rest_003",
+      "stars": 4,
+      "text": "Ottimo pesce fresco a prezzi equi. Il branzino e le seppie erano deliziosi. Il servizio era discreto, non troppo veloce. Il locale è sempre affollato e abbastanza rumoroso. Vale la visita."
+    },
+    {
+      "review_id": "rev_040",
+      "business_id": "rest_003",
+      "stars": 3,
+      "text": "Il cibo è buono ma il servizio lascia a desiderare. Abbiamo aspettato a lungo e dovuto chiamare il cameriere più volte. Il pesce era fresco e gustoso. L'ambiente è molto rumoroso. Prezzi nella media."
+    },
+    {
+      "review_id": "rev_041",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "Freschezza del pesce impeccabile. Ho provato varie osterie a Genova e questa è di gran lunga la migliore. Il personale è gentile e attento. Il locale è vivace, forse un po' rumoroso. Prezzi molto onesti per la qualità."
+    },
+    {
+      "review_id": "rev_042",
+      "business_id": "rest_003",
+      "stars": 4,
+      "text": "Uno dei miei ristoranti preferiti a Genova. Il pesce è sempre fresco e i piatti ben cucinati. Il servizio può essere lento ma il personale è sempre gentile. L'atmosfera è vivace. Prezzi equi."
+    },
+    {
+      "review_id": "rev_043",
+      "business_id": "rest_003",
+      "stars": 5,
+      "text": "Venuto su consiglio di un amico e sono rimasto stupito. Il pesce freschissimo e la preparazione eccellente. Il cameriere è stato gentile e molto disponibile. L'ambiente è vivace e caotico ma piacevole. I prezzi sono ragionevoli per questa qualità."
+    },
+    {
+      "review_id": "rev_044",
+      "business_id": "rest_003",
+      "stars": 1,
+      "text": "Pessima esperienza. Abbiamo aspettato oltre un'ora per il cibo e quando è arrivato era tiepido. Il pesce non sembrava freschissimo. Il servizio era inattento e scortese. Il locale era rumoroso e sovraffollato. Non vale i soldi che chiedono."
+    },
+    {
+      "review_id": "rev_045",
+      "business_id": "rest_003",
+      "stars": 4,
+      "text": "Ottima osteria di pesce. Il fritto misto e le linguine allo scoglio sono entrambi eccellenti. Il servizio discreto, un po' lento ma gentile. L'atmosfera è vivace e autentica. Prezzi nella norma per pesce fresco di qualità."
+    },
+    {
+      "review_id": "rev_046",
+      "business_id": "rest_004",
+      "stars": 4,
+      "text": "Cucina gourmet di alto livello. I piatti erano creativi e ben presentati, ogni boccone una sorpresa piacevole. Il servizio era impeccabile, professionale e attento. L'ambiente è elegante e raffinato, perfetto per occasioni speciali. I prezzi sono molto alti ma giustificati dalla qualità."
+    },
+    {
+      "review_id": "rev_047",
+      "business_id": "rest_004",
+      "stars": 3,
+      "text": "Cucina buona ma non all'altezza del prezzo. I piatti erano elaborati ma mancavano di sapore. Il servizio era formale ma un po' freddo. L'atmosfera è elegante e silenziosa. I prezzi sono decisamente troppo alti per quello che si mangia."
+    },
+    {
+      "review_id": "rev_048",
+      "business_id": "rest_004",
+      "stars": 5,
+      "text": "Cena indimenticabile. La qualità degli ingredienti era eccezionale e la creatività dello chef sorprendente. Il servizio era di altissimo livello, attento e discreto. L'ambiente è lussuoso e raffinato. Certo, si paga tanto, ma l'esperienza vale ogni euro."
+    },
+    {
+      "review_id": "rev_049",
+      "business_id": "rest_004",
+      "stars": 2,
+      "text": "Deludente per un ristorante di questo livello e prezzo. Il cibo era tecnicamente eseguito ma privo di anima e sapore. Il servizio era lento e distaccato. L'ambiente è bello ma freddo. Assolutamente troppo caro per quello che si mangia."
+    },
+    {
+      "review_id": "rev_050",
+      "business_id": "rest_004",
+      "stars": 4,
+      "text": "Alta cucina italiana di qualità. Gli ingredienti sono freschi e selezionati, i piatti creativi. Il personale professionale e premuroso. L'atmosfera è sofisticata e confortevole. I prezzi sono elevati ma in linea con il livello del locale."
+    },
+    {
+      "review_id": "rev_051",
+      "business_id": "rest_004",
+      "stars": 5,
+      "text": "Ristorante straordinario. Ogni piatto era una vera opera d'arte, sia nel sapore che nella presentazione. Il servizio era eccellente, personale preparato e molto cortese. L'ambiente è elegante e accogliente. Vale ogni centesimo speso."
+    },
+    {
+      "review_id": "rev_052",
+      "business_id": "rest_004",
+      "stars": 1,
+      "text": "Assolutamente non vale i prezzi esorbitanti. Il cibo era mediocre e le porzioni ridicolmente piccole. Il servizio era lento e scortese, ci siamo sentiti a disagio. L'ambiente è freddo e poco accogliente. Non ci tornerò mai."
+    },
+    {
+      "review_id": "rev_053",
+      "business_id": "rest_004",
+      "stars": 3,
+      "text": "Cucina discreta ma non eccelsa. I piatti erano ben presentati ma il sapore non era memorabile. Il servizio era formale ma non caldo. L'atmosfera è raffinata. I prezzi sono troppo alti per quello che si ottiene."
+    },
+    {
+      "review_id": "rev_054",
+      "business_id": "rest_004",
+      "stars": 4,
+      "text": "Ottima cucina creativa. I risotti e i secondi di carne erano eccellenti. Il personale efficiente e molto cortese. L'ambiente è elegante e curato. Prezzi alti ma giustificati dalla qualità."
+    },
+    {
+      "review_id": "rev_055",
+      "business_id": "rest_004",
+      "stars": 2,
+      "text": "Mi aspettavo molto di più. Il cibo era buono ma non straordinario per i prezzi che praticano. Il servizio era lento e il cameriere poco attento. L'atmosfera è bella ma un po' fredda e impersonale. Troppo caro."
+    },
+    {
+      "review_id": "rev_056",
+      "business_id": "rest_004",
+      "stars": 5,
+      "text": "Adoro questo posto. La cucina è di altissima qualità, ogni piatto è una scoperta. Il personale è sempre gentile, professionale e attento. L'atmosfera è elegante e rilassante. Sì, si spende tanto, ma si torna sempre volentieri."
+    },
+    {
+      "review_id": "rev_057",
+      "business_id": "rest_004",
+      "stars": 3,
+      "text": "Il cibo è buono ma le porzioni sono troppo piccole per i prezzi. Il servizio era formale ma non sempre attento. L'ambiente è elegante. I prezzi sono eccessivi."
+    },
+    {
+      "review_id": "rev_058",
+      "business_id": "rest_004",
+      "stars": 4,
+      "text": "Eccellente ristorante gourmet. I piatti sono creativi e ben eseguiti. Il personale è professionale e disponibile. L'ambiente è sofisticato. I prezzi sono alti ma in linea con la qualità offerta."
+    },
+    {
+      "review_id": "rev_059",
+      "business_id": "rest_004",
+      "stars": 4,
+      "text": "Cucina di alto livello e servizio impeccabile. Gli ingredienti sono di prima qualità. L'atmosfera è elegante e tranquilla. I prezzi sono elevati ma l'esperienza complessiva è notevole."
+    },
+    {
+      "review_id": "rev_060",
+      "business_id": "rest_004",
+      "stars": 2,
+      "text": "Deludente. Il cibo era elaborato ma privo di sapore. Il servizio lento e distaccato. L'ambiente è bello ma freddo. Non vale i prezzi che chiedono."
+    },
+    {
+      "review_id": "rev_061",
+      "business_id": "rest_005",
+      "stars": 5,
+      "text": "La cucina toscana più autentica che si possa trovare a Firenze. La ribollita e la bistecca alla fiorentina erano semplicemente perfette. Il personale era caloroso e accogliente come in famiglia. L'atmosfera è rustica e romantica. Prezzi onestissimi per questa qualità."
+    },
+    {
+      "review_id": "rev_062",
+      "business_id": "rest_005",
+      "stars": 4,
+      "text": "Ottima trattoria toscana. Il cinghiale e i pici all'aglione erano deliziosi. Il servizio era buono, il personale gentile e disponibile. L'ambiente è caldo e familiare. Prezzi nella norma per Firenze."
+    },
+    {
+      "review_id": "rev_063",
+      "business_id": "rest_005",
+      "stars": 3,
+      "text": "La cucina è buona ma non eccezionale come dicono. Ho preso la bistecca che era un po' troppo cotta. Il servizio era ok ma non memorabile. L'atmosfera è gradevole. I prezzi sono onesti."
+    },
+    {
+      "review_id": "rev_064",
+      "business_id": "rest_005",
+      "stars": 5,
+      "text": "La migliore trattoria toscana che abbia mai visitato. Il cibo è genuino e preparato con ingredienti del territorio. Il personale è straordinario, ci ha fatto sentire a casa. L'atmosfera è meravigliosa, rustica e intima. Prezzi più che onesti per questa qualità."
+    },
+    {
+      "review_id": "rev_065",
+      "business_id": "rest_005",
+      "stars": 2,
+      "text": "Molto deludente. Il cibo era mediocre e privo di carattere. Il servizio era lento e il personale poco attento. L'atmosfera è gradevole ma il rumore era fastidioso. I prezzi sono nella media ma non giustificati dalla qualità."
+    },
+    {
+      "review_id": "rev_066",
+      "business_id": "rest_005",
+      "stars": 4,
+      "text": "Cucina toscana genuina e saporita. La ribollita era calda e confortante, i pappardelli al cinghiale eccellenti. Il personale professionale e cordiale. L'ambiente è accogliente e rustico. Buon rapporto qualità prezzo."
+    },
+    {
+      "review_id": "rev_067",
+      "business_id": "rest_005",
+      "stars": 5,
+      "text": "Un posto magico. Il cibo è di una qualità eccezionale, ogni piatto racconta la tradizione toscana. Il servizio era impeccabile e caloroso. L'atmosfera è intima e romantica, perfetta per una serata speciale. Prezzi giusti e porzioni generose."
+    },
+    {
+      "review_id": "rev_068",
+      "business_id": "rest_005",
+      "stars": 1,
+      "text": "Pessima esperienza. Il cibo era scadente e arrivato freddo. Il servizio era lentissimo e il cameriere scortese. Il locale era rumoroso e sovraffollato. I prezzi sono troppo alti per questa qualità deludente."
+    },
+    {
+      "review_id": "rev_069",
+      "business_id": "rest_005",
+      "stars": 4,
+      "text": "Trattoria autentica con buona cucina toscana. I piatti tradizionali sono tutti ben eseguiti. Il personale gentile e disponibile. L'atmosfera è calda e accogliente. Prezzi onesti."
+    },
+    {
+      "review_id": "rev_070",
+      "business_id": "rest_005",
+      "stars": 3,
+      "text": "Cucina discreta ma non all'altezza della fama. La bistecca era buona ma il contorno deludente. Il servizio era nella media. L'ambiente è piacevole. Prezzi equi."
+    },
+    {
+      "review_id": "rev_071",
+      "business_id": "rest_005",
+      "stars": 5,
+      "text": "Assolutamente straordinario. La cucina toscana espressa al meglio, ingredienti del territorio e sapori autentici. Il personale accogliente e professionale. L'atmosfera è romantica e curata. Vale ogni euro speso."
+    },
+    {
+      "review_id": "rev_072",
+      "business_id": "rest_005",
+      "stars": 4,
+      "text": "Una delle mie trattorie preferite a Firenze. Il cibo è sempre fresco e saporito. Il personale è cordiale e attento. L'atmosfera è rustica e confortevole. Ottimo rapporto qualità prezzo."
+    },
+    {
+      "review_id": "rev_073",
+      "business_id": "rest_005",
+      "stars": 2,
+      "text": "Mi aspettavo molto di più. Il cibo era ordinario e senza carattere. Il servizio lento e il cameriere poco presente. L'ambiente è carino ma rumoroso. Non vale i prezzi che praticano."
+    },
+    {
+      "review_id": "rev_074",
+      "business_id": "rest_005",
+      "stars": 5,
+      "text": "Una delle migliori esperienze culinarie che abbia mai avuto in Toscana. La cucina è eccellente, ogni piatto è preparato con cura e passione. Il personale è meraviglioso, caloroso e premuroso. L'atmosfera è bellissima. I prezzi sono più che giusti."
+    },
+    {
+      "review_id": "rev_075",
+      "business_id": "rest_005",
+      "stars": 3,
+      "text": "Cucina toscana discreta. I pici erano buoni ma il cinghiale un po' stopposo. Il servizio era ok. L'ambiente è gradevole. Prezzi nella media."
+    }
+  ]
+}

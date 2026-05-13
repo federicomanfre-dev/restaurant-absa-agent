@@ -1,0 +1,36 @@
+# Virtual environment
+absa/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Pre-computed data (troppo pesanti per git, si rigenerano con gli script)
+data/processed/
+*.parquet
+*.npy
+*.index
+
+# Modelli scaricati da HuggingFace (cache locale)
+*.bin
+*.safetensors
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
